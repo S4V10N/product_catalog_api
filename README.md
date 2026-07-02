@@ -20,24 +20,33 @@ Ensure you have **Python 3.12 or higher** installed on your computer.
 ### 2. Installation & Setup
 Clone the repository, navigate into the project folder, and set up your virtual environment:
 
-```bash
+
 # Clone the repository and open folder
+```bash
 git clone https://github.com/S4V10N/product_catalog_api.git
+```
 
 Navigate to the location of the folder and open vscode there 
 
 # Create a virtual environment
+```bash
 python -m venv venv
+```
 
 # Activate the virtual environment
 
-# On Windows:
+ On Windows:
+```bash
 .\venv\Scripts\activate
+```
 
-# On Mac/Linux:
+ On Mac/Linux:
+```bash
 source venv/bin/activate
+```
 
 # Install required dependencies
+```bash
 pip install -r requirements.txt 
 ```
 
